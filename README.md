@@ -9,7 +9,7 @@ Data-center infrastructure engineer with **25+ years** across enterprise storage
 | Project | What it is |
 | :--- | :--- |
 | [**ai-infiniband-homelab**](https://github.com/bathmane65/ai-infiniband-homelab) | Two-node GPU Kubernetes cluster with a dual-rail InfiniBand / RoCE fabric, ZFS storage and NVIDIA DCGM monitoring, fully documented with a rebuild procedure and troubleshooting case studies |
-| [**usdzsport**](https://github.com/bathmane65/usdzsport) | Multi-sport results website ([usdzsport.live](https://usdzsport.live)) |
+| [**USDZSPORT**](https://usdzsport.live) | Multi-sport results website (live site, source private) |
 
 ### Toolbox
 

@@ -18,7 +18,7 @@ Data-center infrastructure engineer with **25+ years** across enterprise storage
 | [**Oracle Data Center Operations Certified Foundations Associate**](https://catalog-education.oracle.com/ords/certview/sharebadge?id=877C1A3C4827E763BA6881CFEACFE00639B5347CA122937C46B329DF8053DED9) | Oracle | Nov 2026 |
 | [**Oracle Cloud Infrastructure 2025 Certified Foundations Associate**](https://catalog-education.oracle.com/pls/certview/sharebadge?id=851DADA823374200067B6780F5279CA95AB1F5FA21AACA1C25C4FCF4BEE955B0) | Oracle | Feb 2026 (valid through Feb 2028) |
 
-**NVIDIA Academy training completed:** [RoCE from A to Z](certificates/NVIDIA_RoCE_from_A_to_Z.pdf) (Aug 2026) · [MLXLink and MLXCables](certificates/NVIDIA_MLXLink_and_MLXCables.pdf) (Sep 2026) · AI Infrastructure and Operations Fundamentals (Apr 2026) · [Cumulus Linux Administration](certificates/NVIDIA_Cumulus_Linux_Administration.pdf) (Mar 2026)
+**NVIDIA Academy training completed:** [RoCE from A to Z](certificates/NVIDIA_RoCE_from_A_to_Z.pdf) (Aug 2026) · [MLXLink and MLXCables](certificates/NVIDIA_MLXLink_and_MLXCables.pdf) (Sep 2026) · [AI Infrastructure and Operations Fundamentals](certificates/NVIDIA_AI_Infrastructure_and_Operations_Fundamentals.pdf) (Apr 2026) · [Cumulus Linux Administration](certificates/NVIDIA_Cumulus_Linux_Administration.pdf) (Mar 2026)
 
 ### Projects
 
